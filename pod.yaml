@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: Pod
+metadata: 
+  name: abhay-pod
+  labels:
+    abhay: singh
+spec:
+  containers:
+   - name: test-container
+     image: nginx
+     ports:
+      - containerPort: 80
+
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-2
+  labels:
+    abhay: singh
+spec:
+  containers:
+   - name: test1container
+     image: nginx
+     ports:
+      - containerPort: 80    

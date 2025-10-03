@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-3
+  labels:
+    abhay: singh
+spec:
+  containers:
+    - name: test3-container
+      image: nginx
+      ports:
+       - containerPort: 80
